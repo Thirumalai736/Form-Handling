@@ -1,0 +1,42 @@
+.card{
+    box-shadow: 2px 2px 15px rgb(8, 8, 8);
+    border-radius: 40px;
+    margin: 15% 23% 0% 23%;
+    border: none;
+    
+}
+button{
+    border-radius: 10px;
+    width:80px ;
+    height:30px ;
+    box-shadow: 0px 4px 8px grey;
+    border: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(72, 137, 193);
+    cursor: pointer;
+
+}
+label{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+    font-style: oblique;
+}
+strong{
+      font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+    font-style: oblique;
+     text-decoration: underline;
+    text-decoration-color: rgb(157, 112, 112);
+    text-decoration-style:     dotted ;
+}
+
+span{
+    color: rgba(230, 82, 220, 0.863);
+}
+
+
+
+
+
